@@ -4,7 +4,7 @@ use std::io;
 use rand::Rng;
 
 fn main() {
-    println!("Guess the number!");
+    println!("Guess the number, for a lucky chance!");
 
     let secret_number = rand::rng().random_range(1..=100);
 
